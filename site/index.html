@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gullak: put your crypto tax aside the moment you make it</title>
+<meta name="description" content="Android app for Solana wallets. Sell a coin at a profit, see the tax for your country, and lock that amount in USDC until tax day." />
+<meta property="og:title" content="Gullak: put your crypto tax aside the moment you make it" />
+<meta property="og:description" content="Sell a coin at a profit, see the tax for your country, and lock that amount in USDC until tax day." />
+<meta property="og:image" content="/icon.png" />
+<link rel="icon" href="/icon.png" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="body"><ellipse cx="60" cy="70" rx="42" ry="38" /></clipPath>
+    <symbol id="pot" viewBox="0 0 120 120">
+      <rect x="44" y="104" width="32" height="8" rx="4" fill="#8c3d1f" />
+      <ellipse cx="60" cy="70" rx="42" ry="38" fill="#f5e3d8" />
+      <g clip-path="url(#body)"><rect class="fill" x="0" y="70" width="120" height="50" fill="#b8562f" /></g>
+      <ellipse cx="60" cy="70" rx="42" ry="38" fill="none" stroke="#8c3d1f" stroke-width="2.5" />
+      <path d="M44 35 C44 29 47 26 52 26 L68 26 C73 26 76 29 76 35" fill="#f5e3d8" stroke="#8c3d1f" stroke-width="2.5" />
+      <rect x="40" y="20" width="40" height="9" rx="4.5" fill="#b8562f" stroke="#8c3d1f" stroke-width="2.5" />
+      <rect x="52" y="22.5" width="16" height="4" rx="2" fill="#111" />
+    </symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><svg width="34" height="34" viewBox="0 0 120 120"><use href="#pot" /></svg>Gullak</a>
+    <nav><a href="#how">How it works</a><a href="#countries">Countries</a><a href="#safe">Your money</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+  </header>
+
+  <section class="hero two">
+    <div>
+      <div class="label">Android app for Solana wallets</div>
+      <h1>Put your crypto tax aside the moment you make it.</h1>
+      <p class="lead">Sell a coin at a profit and Gullak works out the tax for your country, using CoinGecko's price at the moment of the trade. One tap locks that amount in USDC until tax day. Only your wallet can open the jar.</p>
+      <div class="btns">
+        <a class="btn" href="#how">See how it works</a>
+        <a class="btn line" href="#countries">Is my country in?</a>
+      </div>
+      <p class="small">The Android app and its source code come with our Long Tail hackathon entry. Works with any wallet that supports Mobile Wallet Adapter: Seeker, Phantom, Solflare.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card" style="display:flex;gap:clamp(16px,2vw,32px);align-items:center;flex-wrap:wrap">
+        <svg class="pot" viewBox="0 0 120 120" style="width:clamp(120px,13vw,220px);flex:0 0 auto"><circle cx="60" cy="9" r="7.5" fill="#b8562f" stroke="#8c3d1f" stroke-width="2" /><circle cx="60" cy="9" r="4" fill="none" stroke="#f5e3d8" stroke-width="1.5" /><use href="#pot" /></svg>
+        <div style="flex:1;min-width:220px">
+          <div class="label">Set aside for tax, 2026-27</div>
+          <div class="big num">₹14,888</div>
+          <p>On ₹47,719 of gains. This wallet lost ₹74,015 on other coins, and in India those losses don't lower the tax.</p>
+          <p class="small">Sample: a real public Solana wallet, read on 14 Dec 2026 with CoinGecko prices at the time of each trade.</p>
+        </div>
+      </div>
+      <div class="card dark">
+        <div class="label" style="color:#bdbcb7">Seeker owners</div>
+        <h3 style="color:#fff;font-size:24px;margin-top:6px">A 10,000 SKR airdrop was worth $216.82 the day it landed. It's worth $83.20 now.</h3>
+        <p>In the US an airdrop counts as income at its value when you get it, so the tax is on $216.82. Gullak shows both numbers and sets the tax aside.</p>
+        <p class="small" style="color:#8a8984">Sample, same wallet. SKR prices from CoinGecko.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="two">
+    <div>
+      <div class="label">How it works</div>
+      <h2>From a sale to a locked jar in one tap.</h2>
+      <p>No account and no sign-up. Gullak reads your Solana wallet, so it works the day you install it.</p>
+      <div class="potrow" aria-label="The jar fills as you put tax aside">
+        <figure><svg viewBox="0 0 120 120"><rect x="44" y="104" width="32" height="8" rx="4" fill="#8c3d1f" /><ellipse cx="60" cy="70" rx="42" ry="38" fill="#f5e3d8" stroke="#8c3d1f" stroke-width="2.5" /><path d="M44 35 C44 29 47 26 52 26 L68 26 C73 26 76 29 76 35" fill="#f5e3d8" stroke="#8c3d1f" stroke-width="2.5" /><rect x="40" y="20" width="40" height="9" rx="4.5" fill="#b8562f" stroke="#8c3d1f" stroke-width="2.5" /><rect x="52" y="22.5" width="16" height="4" rx="2" fill="#111" /></svg><figcaption>Empty</figcaption></figure>
+        <figure><svg viewBox="0 0 120 120"><defs><clipPath id="b2"><ellipse cx="60" cy="70" rx="42" ry="38" /></clipPath></defs><rect x="44" y="104" width="32" height="8" rx="4" fill="#8c3d1f" /><ellipse cx="60" cy="70" rx="42" ry="38" fill="#f5e3d8" /><g clip-path="url(#b2)"><rect x="0" y="85" width="120" height="40" fill="#b8562f" /></g><ellipse cx="60" cy="70" rx="42" ry="38" fill="none" stroke="#8c3d1f" stroke-width="2.5" /><path d="M44 35 C44 29 47 26 52 26 L68 26 C73 26 76 29 76 35" fill="#f5e3d8" stroke="#8c3d1f" stroke-width="2.5" /><rect x="40" y="20" width="40" height="9" rx="4.5" fill="#b8562f" stroke="#8c3d1f" stroke-width="2.5" /><rect x="52" y="22.5" width="16" height="4" rx="2" fill="#111" /></svg><figcaption>Filling</figcaption></figure>
+        <figure><svg viewBox="0 0 120 120"><defs><clipPath id="b3"><ellipse cx="60" cy="70" rx="42" ry="38" /></clipPath></defs><rect x="44" y="104" width="32" height="8" rx="4" fill="#8c3d1f" /><ellipse cx="60" cy="70" rx="42" ry="38" fill="#f5e3d8" /><g clip-path="url(#b3)"><rect x="0" y="36" width="120" height="90" fill="#b8562f" /></g><ellipse cx="60" cy="70" rx="42" ry="38" fill="none" stroke="#8c3d1f" stroke-width="2.5" /><path d="M44 35 C44 29 47 26 52 26 L68 26 C73 26 76 29 76 35" fill="#f5e3d8" stroke="#8c3d1f" stroke-width="2.5" /><rect x="40" y="20" width="40" height="9" rx="4.5" fill="#b8562f" stroke="#8c3d1f" stroke-width="2.5" /><rect x="52" y="22.5" width="16" height="4" rx="2" fill="#111" /></svg><figcaption>Ready for tax day</figcaption></figure>
+      </div>
+    </div>
+    <div class="card">
+      <ol class="steps">
+        <li><span class="n">1</span><span><b>You sell a coin from your wallet</b>On Jupiter, in Phantom, anywhere. Gullak notices the sale and sends you a notification.</span></li>
+        <li><span class="n">2</span><span><b>It prices the sale at that moment</b>CoinGecko's price for both coins at the time of the trade, turned into your currency at that day's rate. Cost comes from your earlier buys.</span></li>
+        <li><span class="n">3</span><span><b>It works out the tax for your country</b>"You made $412 on BONK. Put $124 in your Tax jar?" Losses, allowances and holding periods follow your country's rules.</span></li>
+        <li><span class="n">4</span><span><b>One tap locks it until tax day</b>Your wallet signs, and the USDC sits in a Jupiter Lock escrow on Solana until the date your tax is due. Then you take it back and pay.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="countries" class="two even">
+    <div>
+      <div class="label">Countries</div>
+      <h2>Your country's rules, with the sources.</h2>
+      <p>Gullak picks your phone's country and you can change it. Where the rate depends on your income, you choose your band once. Every rule in the app links to the tax office page it comes from.</p>
+      <p class="small">Estimates to help you put money aside, not tax advice.</p>
+    </div>
+    <div class="card rows">
+      <div><span>United States</span><span>10 to 37% short term, 0 to 20% long term</span></div>
+      <div><span>India</span><span>31.2% on each winning sale, 1% TDS</span></div>
+      <div><span>United Kingdom</span><span>18% or 24% above £3,000</span></div>
+      <div><span>Japan</span><span>your income band</span></div>
+      <div><span>Germany</span><span>0% after a year</span></div>
+      <div><span>Canada</span><span>half the gain at your rate</span></div>
+      <div><span>Australia</span><span>half off after 12 months</span></div>
+      <div><span>South Korea, Hong Kong, Singapore, UAE</span><span>no tax for investors, save instead</span></div>
+    </div>
+  </section>
+
+  <section id="safe" class="grid cols3">
+    <div class="card">
+      <h3>Gullak never holds your money</h3>
+      <p>A jar is a Jupiter Lock escrow that your own wallet creates. You are the sender and the receiver.</p>
+    </div>
+    <div class="card">
+      <h3>Audited, and tested</h3>
+      <p>Jupiter Lock was audited by OtterSec and Sec3. We also checked that a stranger can't break someone else's jar: the program refuses.</p>
+    </div>
+    <div class="card">
+      <h3>Break it early if you allowed it</h3>
+      <p>Choose when you lock: allow breaking early, or keep it shut until the date. Program <code>LocpQgucEQHbqNABEYvBvwoxCPsSbG91A1QaQhQQqjn</code></p>
+    </div>
+  </section>
+
+  <footer>
+    <span><a href="https://www.coingecko.com/en/api/?utm_source=gullak&amp;utm_medium=referral">Powered by Coingecko API</a></span>
+    <span>Estimates, not tax advice.</span>
+    <span><a href="/privacy.html">Privacy</a> &nbsp; <a href="/terms.html">Terms</a></span>
+  </footer>
+</div>
+</body>
+</html>

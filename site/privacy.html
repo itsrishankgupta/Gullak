@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gullak privacy policy</title>
+<link rel="icon" href="/icon.png" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><img src="/icon.png" width="34" height="34" alt="" style="border-radius:8px" />Gullak</a>
+    <nav><a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+  </header>
+  <section class="two">
+    <div>
+      <div class="label">Privacy</div>
+      <h1>No account. No tracking. Your keys never leave your wallet.</h1>
+      <p class="small">Last updated 14 December 2026</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>No personal details</h3>
+        <p>Gullak has no sign-up. It never asks for your name, email or phone number, and it never sees your private keys. Your wallet app signs every transaction.</p>
+      </div>
+      <div class="card">
+        <h3>What leaves your phone</h3>
+        <p>The public Solana address you choose to look at, and the currency you picked. Our server uses them to fetch public market and on-chain data from CoinGecko and Solana, and keeps them only in a short cache of a few minutes.</p>
+        <p>If you use "Check my wallet" for a Seeker, your wallet signs a sign-in message and our server checks it once. Nothing is stored.</p>
+        <p>On devnet, "Get test funds" sends your address to our server so it can send test tokens. It is kept in memory for a few hours so the same wallet can't ask again right away.</p>
+        <p>Our server runs on Vercel, which keeps standard request logs (such as IP address and time) under its own policy.</p>
+      </div>
+      <div class="card">
+        <h3>What stays on your phone</h3>
+        <p>Your country, tax band, jar names and alert settings are stored only on your device. Uninstalling the app removes them. Jars themselves live on Solana and stay there.</p>
+      </div>
+      <div class="card">
+        <h3>No ads, no trackers</h3>
+        <p>Gullak has no analytics, no ads and no trackers. Notifications are created on your phone, not sent from a server. This site loads no outside fonts or scripts.</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <span><a href="https://www.coingecko.com/en/api/?utm_source=gullak&amp;utm_medium=referral">Powered by Coingecko API</a></span>
+    <span>Estimates, not tax advice.</span>
+    <span><a href="/privacy.html">Privacy</a> &nbsp; <a href="/terms.html">Terms</a></span>
+  </footer>
+</div>
+</body>
+</html>
