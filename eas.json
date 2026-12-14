@@ -1,0 +1,40 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_PROXY_URL": "https://gullak-proxy.vercel.app/api"
+      },
+      "android": {
+        "buildType": "apk",
+        "credentialsSource": "local"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_PROXY_URL": "https://gullak-proxy.vercel.app/api",
+        "EXPO_PUBLIC_DEFAULT_NETWORK": "devnet"
+      },
+      "android": {
+        "buildType": "apk",
+        "credentialsSource": "local"
+      }
+    },
+    "dapp-store": {
+      "env": {
+        "EXPO_PUBLIC_PROXY_URL": "https://gullak-proxy.vercel.app/api",
+        "EXPO_PUBLIC_DEFAULT_NETWORK": "mainnet"
+      },
+      "android": {
+        "buildType": "apk",
+        "credentialsSource": "local"
+      }
+    }
+  }
+}

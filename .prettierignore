@@ -1,0 +1,12 @@
+# Add files here to ignore them from prettier formatting
+/.expo
+/android
+/coverage
+/dist
+/ios
+/tmp
+pnpm-lock.yaml
+src/uniwind-types.d.ts
+# recorded api responses, kept as they came
+server/fixtures
+src/features/gullak/sample-wallet.json
