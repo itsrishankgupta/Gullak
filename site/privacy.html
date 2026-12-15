@@ -17,7 +17,7 @@
     <div>
       <div class="label">Privacy</div>
       <h1>No account. No tracking. Your keys never leave your wallet.</h1>
-      <p class="small">Last updated 14 December 2026</p>
+      <p class="small">Last updated 15 December 2026</p>
     </div>
     <div class="grid">
       <div class="card">
@@ -27,17 +27,23 @@
       <div class="card">
         <h3>What leaves your phone</h3>
         <p>The public Solana address you choose to look at, and the currency you picked. Our server uses them to fetch public market and on-chain data from CoinGecko and Solana, and keeps them only in a short cache of a few minutes.</p>
-        <p>If you use "Check my wallet" for a Seeker, your wallet signs a sign-in message and our server checks it once. Nothing is stored.</p>
+        <p>If you use "Check my wallet" for a Seeker, your wallet signs a sign-in message and our server checks it once. The server keeps only a one-time code from that sign-in, for a few minutes, so the same sign-in can't be used twice.</p>
+        <p>When you make or open a jar, the app talks to Solana's public servers (api.mainnet-beta.solana.com or api.devnet.solana.com). Like for any Solana app, they see your public address and the transactions your wallet signs.</p>
+        <p>Coin logos load from CoinGecko's image server.</p>
         <p>On devnet, "Get test funds" sends your address to our server so it can send test tokens. It is kept in memory for a few hours so the same wallet can't ask again right away.</p>
         <p>Our server runs on Vercel, which keeps standard request logs (such as IP address and time) under its own policy.</p>
       </div>
       <div class="card">
         <h3>What stays on your phone</h3>
-        <p>Your country, tax band, jar names and alert settings are stored only on your device. Uninstalling the app removes them. Jars themselves live on Solana and stay there.</p>
+        <p>Your country, tax band, the address you connected or chose to watch, jar names, alert settings and any tax payments you record are stored only on your device. Uninstalling the app removes them. Jars themselves live on Solana and stay there.</p>
       </div>
       <div class="card">
         <h3>No ads, no trackers</h3>
         <p>Gullak has no analytics, no ads and no trackers. Notifications are created on your phone, not sent from a server. This site loads no outside fonts or scripts.</p>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <p>Questions about privacy or about Gullak: <a href="mailto:gullakhelp@gmail.com">gullakhelp@gmail.com</a>. If this policy changes, the date at the top changes with it.</p>
       </div>
     </div>
   </section>
