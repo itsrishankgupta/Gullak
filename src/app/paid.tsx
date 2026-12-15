@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { TextInput } from 'react-native'
 import { money } from '@/features/gullak/format'
 import { useHomeView } from '@/features/gullak/model'
+import { useActiveAddress } from '@/features/gullak/data/use-wallet-data'
 import { paidKey, setSettings, useSettings } from '@/features/gullak/store'
 import { alert } from '@/features/gullak/ui/notice'
 import { BackBar, Button, Card, Note, Row, Screen, T } from '@/features/gullak/ui/kit'
@@ -11,6 +12,7 @@ import { c, f, r } from '@/features/gullak/ui/theme'
 // gullak can't see a payment made on a tax website, so the user records it here
 export default function Paid() {
   const p = useLocalSearchParams<{ usd?: string; year?: string }>()
+  const address = useActiveAddress()
   const s = useSettings()
   const { view, query } = useHomeView()
   const fx = query.data?.fxNow ?? 1
@@ -25,7 +27,7 @@ export default function Paid() {
   }
   // a payment for last year's tax comes with ?year=
   const year = p.year ?? view.yearLabel
-  const key = paidKey(s.country, year)
+  const key = paidKey(s.country, year, address)
   const target = year === view.yearLabel ? view.setAside : (view.previous?.setAside ?? 0)
   const already = s.paid[key] ?? 0
   const value = Number(text.replace(/,/g, ''))

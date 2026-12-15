@@ -57,7 +57,7 @@ export default function Home() {
   const fx = query.data?.fxNow ?? 1
   const lockedLocal = taxLockedUsd * fx
   const unit = view ? minUnit(view.currency) : 0.01
-  const paidLocal = view ? (s.paid[paidKey(s.country, view.yearLabel)] ?? 0) : 0
+  const paidLocal = view ? (s.paid[paidKey(s.country, view.yearLabel, address)] ?? 0) : 0
   const rawGap = view ? Math.max(0, view.setAside - lockedLocal - paidLocal) : 0
   // fractions of a cent aren't worth a transaction
   const gap = rawGap >= unit ? rawGap : 0
@@ -191,7 +191,7 @@ export default function Home() {
           {view.previous ? (
             <PreviousYear
               previous={view.previous}
-              paid={s.paid[paidKey(s.country, view.previous.yearLabel)] ?? 0}
+              paid={s.paid[paidKey(s.country, view.previous.yearLabel, address)] ?? 0}
               currency={view.currency}
               fx={fx}
               canLock={!!account}

@@ -58,4 +58,5 @@ export function resetSettings() {
 
 export const useSettings = () => useStore($settings)
 
-export const paidKey = (country: string, year: string) => `${country}:${year}`
+// per wallet too, so payments you record never show up on the sample or a watched address
+export const paidKey = (country: string, year: string, wallet: string | null) => `${country}:${year}:${wallet ?? ''}`
