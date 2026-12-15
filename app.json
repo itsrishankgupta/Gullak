@@ -10,7 +10,7 @@
       "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW"],
       "package": "com.gullak.app",
       "predictiveBackGestureEnabled": false,
-      "versionCode": 3
+      "versionCode": 5
     },
     "experiments": {
       "reactCompiler": true,
@@ -67,7 +67,7 @@
       "favicon": "./assets/images/favicon.png",
       "output": "static"
     },
-    "version": "1.0.2",
+    "version": "1.0.4",
     "extra": {
       "router": {
         "asyncRoutes": {
