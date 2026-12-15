@@ -4,7 +4,10 @@ Put your crypto tax aside the moment you make it.
 
 Gullak is an Android app for people who trade from a Solana wallet on their phone. When you sell a coin at a profit, it works out the tax for your country from CoinGecko's price at the moment of the trade, and one tap locks that amount in USDC until tax day. Only your wallet can open the jar. A gullak is the clay money pot most Indian kids save coins in.
 
-- APK: [Gullak for Android, latest release](https://github.com/itsrishankgupta/Gullak/releases/latest)
+## Get the app
+
+- **Demo build, for judges: install now.** [Gullak 1.0.4 APK](https://github.com/itsrishankgupta/Gullak/releases/latest). Opens on devnet with a test faucet and a 2-minute test unlock, so you can try every flow with no real money. It can switch to mainnet in Settings.
+- **Solana dApp Store build: in review.** Submitted on 15 Dec 2026; Solana Mobile's review usually takes 3 to 4 business days. This build opens on mainnet and has no short demo unlock. Proof on Solana: the [App NFT](https://solscan.io/token/AExACjVoMYXuUPbJrmA1n3T1Jv6vDQ97j2TpaBitHdyf) and the [submission for review](https://solscan.io/tx/2hkYVFQ87gX7KSwznpxQCKn6jSzwh22FRevdzgGZ8tM2prcsXNgnDGQMoin3rxYxZv4WPwSzsF4QFdgNwCzAcAy). The store link replaces this line once it's approved.
 - Demo video, 2 min: https://youtu.be/yN6QU4lslQo
 - Website, privacy and terms: https://gullak-proxy.vercel.app
 
