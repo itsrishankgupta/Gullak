@@ -122,7 +122,6 @@ The app needs a development build (Mobile Wallet Adapter doesn't work in Expo Go
 
 - Estimates to help you put money aside, not tax advice. Rules change, and your own situation matters.
 - Gullak only sees the wallet you choose: not exchange trades, not plain SOL transfers between wallets, and not swap fees (leaving fees out makes the estimate a little higher).
-- Rupee values use the global USDC rate for each day (CoinGecko). Indian exchanges priced USDC 8 to 11% higher in Dec 2026, and there is no official rule on which rate to use, so for India the estimate can be about that much lower.
 - Wallet history from CoinGecko reaches back to about October 2025. Older buys use the average buy price, or show as unknown.
 - India has no rule yet for airdrops or staking, so Gullak shows their value and doesn't set tax aside for them. Japan, Canada and Australia airdrop rules are also unclear, so Gullak sets them aside to be safe and says so.
 - The wallet endpoints need CoinGecko's Analyst plan.
