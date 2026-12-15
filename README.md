@@ -5,7 +5,7 @@ Put your crypto tax aside the moment you make it.
 Gullak is an Android app for people who trade from a Solana wallet on their phone. When you sell a coin at a profit, it works out the tax for your country from CoinGecko's price at the moment of the trade, and one tap locks that amount in USDC until tax day. Only your wallet can open the jar. A gullak is the clay money pot most Indian kids save coins in.
 
 - APK: [Gullak for Android, latest release](https://github.com/itsrishankgupta/Gullak/releases/latest)
-- Demo video, 2 min: (YouTube link, added after upload)
+- Demo video, 2 min: https://youtu.be/yN6QU4lslQo
 - Website, privacy and terms: https://gullak-proxy.vercel.app
 
 Built for the Long Tail hackathon (CoinGecko API x Superteam), Seeker Mobile Apps track. Everything here was written from 1 Dec 2026, starting from the official Solana Mobile template (`npx solana-mobile create`, Expo Kit).
@@ -122,6 +122,7 @@ The app needs a development build (Mobile Wallet Adapter doesn't work in Expo Go
 
 - Estimates to help you put money aside, not tax advice. Rules change, and your own situation matters.
 - Gullak only sees the wallet you choose: not exchange trades, not plain SOL transfers between wallets, and not swap fees (leaving fees out makes the estimate a little higher).
+- Rupee values use the global USDC rate for each day (CoinGecko). Indian exchanges priced USDC 8 to 11% higher in Dec 2026, and there is no official rule on which rate to use, so for India the estimate can be about that much lower.
 - Wallet history from CoinGecko reaches back to about October 2025. Older buys use the average buy price, or show as unknown.
 - India has no rule yet for airdrops or staking, so Gullak shows their value and doesn't set tax aside for them. Japan, Canada and Australia airdrop rules are also unclear, so Gullak sets them aside to be safe and says so.
 - The wallet endpoints need CoinGecko's Analyst plan.
