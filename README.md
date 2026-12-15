@@ -4,8 +4,8 @@ Put your crypto tax aside the moment you make it.
 
 Gullak is an Android app for people who trade from a Solana wallet on their phone. When you sell a coin at a profit, it works out the tax for your country from CoinGecko's price at the moment of the trade, and one tap locks that amount in USDC until tax day. Only your wallet can open the jar. A gullak is the clay money pot most Indian kids save coins in.
 
-- APK: (GitHub release link, added when the repo is public)
-- Demo video: (link)
+- APK: [Gullak for Android, latest release](https://github.com/itsrishankgupta/Gullak/releases/latest)
+- Demo video, 2 min: (YouTube link, added after upload)
 - Website, privacy and terms: https://gullak-proxy.vercel.app
 
 Built for the Long Tail hackathon (CoinGecko API x Superteam), Seeker Mobile Apps track. Everything here was written from 1 Dec 2026, starting from the official Solana Mobile template (`npx solana-mobile create`, Expo Kit).
@@ -17,13 +17,15 @@ Built for the Long Tail hackathon (CoinGecko API x Superteam), Seeker Mobile App
 3. Open **Jars**, tap **Connect wallet** (Fake Wallet or Phantom on devnet), then **Get test funds**. Our server sends 0.02 test SOL and 50 test USDC.
 4. **New jar**, 5 USDC, unlock **In 2 minutes (test)**, Lock. Your wallet signs, the jar shows up, and the lock is on Solscan.
 5. After 2 minutes tap **Take back**. Make another jar and tap **Break early** to see the other path.
+
+This APK also offers **In 2 minutes (demo)** on mainnet, which is how the video shows the same flow with real USDC. The dApp Store build keeps short unlocks on devnet only.
 6. Settings has **Check for new sales now** (the notification Gullak sends after a sale) and the Seeker check (Sign in with Solana, then a Genesis Token check on our server).
 
 ## Why I built it
 
-I'm in India. Here a crypto gain is taxed 31.2% on every winning sale, a loss on one coin can't cut the tax on another, and the tax department sent 44,057 messages to people who traded crypto but left that part of their return empty ([Business Today, 10 Dec 2025](https://www.businesstoday.in/personal-finance/tax/story/crypto-traders-under-scrutiny-44000-tax-notices-issued-for-non-disclosure-of-gains-govt-says-506077-2025-12-10)). It's easy to find out what you owe only at filing time, after the money is spent.
+I'm in India. Here a crypto gain is taxed 31.2% on every winning sale, a loss on one coin can't cut the tax on another, and the government told Parliament that over 44,000 tax notices went out to people who traded crypto but didn't disclose their profits ([Business Today, 10 Dec 2025](https://www.businesstoday.in/personal-finance/tax/story/crypto-traders-under-scrutiny-44000-tax-notices-issued-for-non-disclosure-of-gains-govt-says-506077-2025-12-10)). It's easy to find out what you owe only at filing time, after the money is spent.
 
-Seeker owners have the same problem with fewer forms: a self-custody wallet gets no tax statement from a DEX, and in the US the SKR airdrop counts as income at its value on the day it landed. The sample wallet got 10,000 SKR worth $216.82 on 17 Feb 2026. On 15 Dec 2026 the same SKR was worth $83.53, but the income is still $216.82.
+Seeker owners have the same problem with fewer forms: a self-custody wallet gets no tax statement from a DEX, and in the US the SKR airdrop counts as income at its value on the day it landed. The sample wallet got 10,000 SKR worth $216.82 on 17 Feb 2026. On 15 Dec 2026 the same SKR was worth about $84, but the income is still $216.82.
 
 So Gullak does one thing: it notices the sale, says how much to put aside, and lets you lock it with one signature so it's still there on tax day.
 
@@ -77,7 +79,13 @@ On mainnet, by simulating the app's own transactions against the live Jupiter Lo
 | Lock with the unlock date passed, then take back | ok: all back |
 | Break early when breaking is not allowed | refused |
 
-On devnet, for real, with the app's code (`scripts/devnet-jar-run.ts`, 15 Dec 2026):
+On mainnet with real USDC, from the app on my phone (15 Dec 2026, recorded in the demo video):
+
+- Locked 0.30 USDC in a Tax jar with **In 2 minutes (demo)**, waited, and took it back.
+- Locked 0.25 USDC in a Savings jar for 3 months with breaking allowed, then broke it early.
+- Phantom showed −0.001846 SOL for each lock and +0.001846 SOL back on each close, so a jar costs only the network fee (0.00001 SOL). All the USDC came back.
+
+On devnet, with the app's code (`scripts/devnet-jar-run.ts`, 15 Dec 2026):
 
 - lock 5 USDC for an hour: [5nGamVZg...](https://solscan.io/tx/5nGamVZg1LghEDQZsuGGCReQ8TEL7hyYCSF8dRiGeFkb8zvk1pSLKFY8QSR8jNvUdnbBBw38NWAU3wWRWfqBJQGU?cluster=devnet)
 - break early: [3qHoEjZc...](https://solscan.io/tx/3qHoEjZcPKLGuCkDzSKAwF3zUDe3Bg2TwZCDmN1MvtPBrRFraQhjVt2V3Rjp5ujdnmQbYomhoWsUAf7uDp6rf9Xx?cluster=devnet)
@@ -86,7 +94,14 @@ On devnet, for real, with the app's code (`scripts/devnet-jar-run.ts`, 15 Dec 20
 
 ## Screenshots
 
-(added from the phone)
+Taken from the demo recording on a Motorola Edge 60 Pro, 15 Dec 2026.
+
+<p>
+<img src="docs/1-home.png" width="200" alt="Home with the sample wallet in India: 14,888 rupees to set aside">
+<img src="docs/2-sale.png" width="200" alt="One sale: sold for, cost, gain, 31.2 percent, set aside">
+<img src="docs/3-jars.png" width="200" alt="Two jars on mainnet: a Tax jar and a Savings jar">
+<img src="docs/4-skr.png" width="200" alt="SKR airdrop valued on the day it landed">
+</p>
 
 ## Run it yourself
 
