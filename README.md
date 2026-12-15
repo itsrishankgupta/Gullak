@@ -2,9 +2,9 @@
 
 Put your crypto tax aside the moment you make it.
 
-[![Watch the 2 minute Gullak demo](docs/video.png)](https://youtu.be/yN6QU4lslQo)
+[![Watch the 2 minute Gullak demo](docs/video.png)](https://youtu.be/_bMoYlkCuX8)
 
-**[Watch the demo video, 2 min](https://youtu.be/yN6QU4lslQo)**
+**[Watch the demo video, 2 min](https://youtu.be/_bMoYlkCuX8)**
 
 Gullak is an Android app for people who trade from a Solana wallet on their phone. When you sell a coin at a profit, it works out the tax for your country from CoinGecko's price at the moment of the trade, and one tap locks that amount in USDC until tax day. Only your wallet can open the jar. A gullak is the clay money pot most Indian kids save coins in.
 
