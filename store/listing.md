@@ -35,5 +35,16 @@ First release: tax for each sale in 11 countries, USDC tax and savings jars on J
 **Assets:**
 - Icon 512x512: store/icon-512.png
 - Banner 1200x600: store/banner-1200x600.png
-- Screenshots 1080x1920 (9:16): store/screens/ (made from the phone)
+- Screenshots 1080x1920 (9:16), in this order:
+  1. store/screens/1-tax-on-every-sale.png
+  2. store/screens/2-priced-at-the-trade.png
+  3. store/screens/3-usdc-jars.png
+  4. store/screens/4-countries.png
+  5. store/screens/5-skr-airdrops.png
+- Package name (must match the listing): com.gullak.app
+- Version: 1.0.4 (versionCode 5)
 - APK: the dapp-store build (opens on mainnet), signed with keys/gullak-release.jks
+
+**dApp Store (15 Dec 2026):**
+- App NFT mint: AExACjVoMYXuUPbJrmA1n3T1Jv6vDQ97j2TpaBitHdyf (mainnet, supply 1)
+- Publisher wallet: the Phantom wallet HdKQQ...wVvuE. Keep it forever, the App NFT lives there.
