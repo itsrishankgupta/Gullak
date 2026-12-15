@@ -19,7 +19,8 @@
       "distribution": "internal",
       "env": {
         "EXPO_PUBLIC_PROXY_URL": "https://gullak-proxy.vercel.app/api",
-        "EXPO_PUBLIC_DEFAULT_NETWORK": "devnet"
+        "EXPO_PUBLIC_DEFAULT_NETWORK": "devnet",
+        "EXPO_PUBLIC_DEMO_JARS": "1"
       },
       "android": {
         "buildType": "apk",

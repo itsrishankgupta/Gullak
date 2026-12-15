@@ -11,6 +11,9 @@ import { alert } from '@/features/gullak/ui/notice'
 
 const DAY = 86_400
 
+// judges' builds can show the whole flow on mainnet with a small amount. the store build keeps it on devnet only
+const DEMO_JARS = process.env.EXPO_PUBLIC_DEMO_JARS === '1'
+
 export default function NewJar() {
   const p = useLocalSearchParams<{
     kind?: string
@@ -37,6 +40,7 @@ export default function NewJar() {
       { key: '6m', label: 'In 6 months', at: now + 182 * DAY },
     )
     if (devnet) list.push({ key: 'test', label: 'In 2 minutes (test)', at: now + 120 })
+    else if (DEMO_JARS) list.push({ key: 'test', label: 'In 2 minutes (demo)', at: now + 120 })
     return list
   }, [p.unlock, p.unlockLabel, devnet, now])
   const [when, setWhen] = useState(options[0].key)
